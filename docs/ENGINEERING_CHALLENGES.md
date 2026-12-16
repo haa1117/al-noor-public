@@ -30,6 +30,6 @@
 **Approach:** A write-access middleware rejects VIEWER requests with a clear 403 message; every mutating route uses it.
 **Outcome:** One place defines who can write.
 
-## 6. Unreleased double-entry engine
+## 6. Unrouted double-entry engine
 
 The repository also contains an earlier double-entry design (invoices, GL, reports, reconciliation routes). It is intentionally not routed in the current app, which uses the simpler ledger. This is kept as reference rather than presented as a feature.

@@ -87,7 +87,7 @@ The SPA calls a Cloudflare Worker that validates input, checks the role, and que
 
 More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
-## Status and Scope
+## Scope
 
 - This is a production application for one company; the screenshots come from a demo build on a generated, fictional dataset.
 - No AI or machine learning is involved.
