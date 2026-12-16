@@ -33,6 +33,6 @@ Model the workbook as one ledger plus filtered views. Every entry carries a site
 - An API smoke-test script exercises login and common flows.
 - No automated UI tests.
 
-## Demo build
+## Portfolio build
 
-The demo uses a generated, fictional "Summit Ridge Builders (Demo)" dataset in a separate local D1 state, so it never touches production data.
+The local build uses a generated, fictional "Summit Ridge Builders" dataset in a separate local D1 state, so it never touches production data.

@@ -22,6 +22,6 @@ Each entry has a direction (IN or OUT), a billed amount and a paid amount. For O
 - An audit log written on entry and master-data changes.
 - An earlier double-entry engine (invoices, GL, reports) that exists in code but is not routed in the current app.
 
-## Demo
+## Local build
 
-Screenshots and the demo build use fictional data for a made-up company, "Summit Ridge Builders (Demo)".
+Screenshots and the local build use fictional data for a made-up company, "Summit Ridge Builders".

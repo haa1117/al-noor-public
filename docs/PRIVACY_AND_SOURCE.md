@@ -8,7 +8,7 @@ This repository is a portfolio showcase for a production application. The produc
 
 The production application holds real business financial records. None of that data is included here, and it was not used for any screenshot.
 
-All screenshots come from a local build running on a generated, fictional dataset for "Summit Ridge Builders (Demo)". The demo database is created by a seeded script and is separate from any real database.
+All screenshots come from a local build running on a generated, fictional dataset for "Summit Ridge Builders". The sample database is created by a seeded script and is separate from any real database.
 
 ## Secrets and configuration
 
@@ -18,6 +18,6 @@ Environment files, signing keys, credentials and deployment configuration are ex
 
 The app is built on open-source libraries, including React, Vite, Tailwind CSS, Radix UI, Hono, Drizzle ORM, jose and bcryptjs, and runs on Cloudflare Workers, D1 and R2. Each remains under its own licence and trademark.
 
-## Demo
+## Local build
 
-The demo build runs a local Worker and a local Vite dev server against the fictional database. It does not connect to any production system.
+The portfolio build runs a local Worker and a local Vite dev server against the fictional database. It does not connect to any production system.

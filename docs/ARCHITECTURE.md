@@ -43,4 +43,4 @@ Write endpoints require a non-VIEWER role.
 
 ## Hosting model
 
-Worker plus D1 (and an R2 binding) on Cloudflare; the SPA is a static build. The demo runs the same Worker locally against a seeded local D1 database.
+Worker plus D1 (and an R2 binding) on Cloudflare; the SPA is a static build. The local build runs the same Worker against a seeded local D1 database.

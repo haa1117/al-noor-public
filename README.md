@@ -23,7 +23,7 @@ React · Vite · Tailwind · Cloudflare Workers · Hono · Drizzle · D1 (SQLite
     <td><img src="assets/screenshots/ledger-erp-new-entry.webp" width="440" alt="New entry dialog with payment out, bill and money in modes" /></td>
   </tr>
 </table>
-<sub>Screenshots are real captures of a local build running on fictional demo data.</sub>
+<sub>Screenshots are real captures of a local build running on fictional sample data.</sub>
 
 </div>
 
@@ -89,7 +89,7 @@ More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
 ## Scope
 
-- This is a production application for one company; the screenshots come from a demo build on a generated, fictional dataset.
+- This is a production application for one company; the screenshots come from a local build on a generated, fictional dataset.
 - No AI or machine learning is involved.
 - An earlier double-entry engine (invoices, GL, reports) exists in the codebase but is not routed in the current app.
 - Automated checks are an API smoke-test script and the import verifier; there are no UI tests.
